@@ -1,4 +1,4 @@
-def call(String registry, String tag, String service) {
+def call(String registry, String service, String tag) {
     withCredentials([
         usernamePassword(credentialsId: 'dockerhub-creds', usernameVariable: 'DOCKER_USER', passwordVariable: 'DOCKER_PASS')
     ]) {
